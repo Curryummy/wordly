@@ -1,0 +1,44 @@
+WordTyper Vocabularies (https://github.com/grhliu/wordtyper-vocabularies)
+ECDICT (https://github.com/skywind3000/ECDICT)
+Source data and derived books: MIT license (as declared by both repositories).
+Third-party data not verified as official exam lists; no affiliation with exam owners.
+
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+V0.4 supplementary content: ielts-packs.js contains 235 independently authored educational vocabulary entries/phrases with Chinese meanings and original illustrative sentences or collocations. Not an official IELTS vocabulary list or frequency ranking.
+IELTS preparation design reference (not a source of copied vocabulary lists):
+https://takeielts.britishcouncil.org/blog/vocabulary-for-ielts
+https://ielts.org/take-a-test/preparation-resources/writing-test-resources/
+
+V0.9: additional 335 independently authored vocabulary/phrase entries with Chinese definitions and original examples or contextual paraphrase pairs. Total 570 supplementary entries across 6 packs, with possible overlap across books. No claim of official frequency, score band, or exhaustive coverage. Existing 235 entries retained.
+Official IELTS preparation references (design only):
+https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking
+https://ielts.org/take-a-test/preparation-resources/writing-test-resources/
+https://ielts.org/news-and-insights/the-chunking-method-teaching-language-learners-how-to-paraphrase
+
+V0.10: 12 independently authored IELTS topic packs (240 entries) and 8 independently authored general primary English packs (160 entries); not copied from commercial books, not aligned to PEP units, not an official word list. Added cet4_high_freq, cet6_high_freq, kaoyan_high_freq remote references per upstream NOTICE (BNC/frq general corpus frequency, not exam paper counts). PEP new edition reference: https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html (edition information only).
+
+
+V0.11 PEP 三年级起点：
+官方教材框架 https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html
+参考目录及单个词汇事实：https://julebu.co/learn/textbook/ ，三上另参照 https://zy.21cnjy.com/20588888 。只收录单词事实，自编中文释义，不复制教材例句、插图或整段内容。按字母排序。第三方之间有出入，未逐页核验，不是官方完整词表。五下、六上为第三方预览，未确认正式教材。六下仅预留导入。社区 JSON https://github.com/RealKai42/qwerty-learner/issues/1044 仅作为用户自行取得并核验使用权的入口，未打包。
