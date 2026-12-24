@@ -1,0 +1,3 @@
+Wordly v0.14 audio
+Bundled audio: generated from the built-in vocabulary with eSpeak 1.48 (https://espeak.sourceforge.net/), encoded to MP3 with LAME. Synthetic, not human recordings. Homographs and phrases may be imperfect.
+Online option: Open Dictionary API (https://opendictionary.dev/docs/), Wikimedia Commons audio, per-file source, author and license shown on playback. Online mode sends the current word only; coverage and availability are not guaranteed.
