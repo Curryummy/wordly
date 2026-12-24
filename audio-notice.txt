@@ -1,3 +1,8 @@
-Wordly v0.14 audio
-Bundled audio: generated from the built-in vocabulary with eSpeak 1.48 (https://espeak.sourceforge.net/), encoded to MP3 with LAME. Synthetic, not human recordings. Homographs and phrases may be imperfect.
-Online option: Open Dictionary API (https://opendictionary.dev/docs/), Wikimedia Commons audio, per-file source, author and license shown on playback. Online mode sends the current word only; coverage and availability are not guaranteed.
+Wordly v0.15: no synthesized or system voice. Only selected recordings from Shtooka and Lingua Libre via Open Dictionary API.
+Test recording: hello, Association Shtooka / Judith Franck, CC BY 3.0 US; MP3 transcode provided by Wikimedia, no edits by Wordly.
+https://commons.wikimedia.org/wiki/File:En-uk-hello.ogg
+https://creativecommons.org/licenses/by/3.0/us/deed.en
+https://opendictionary.dev/docs/
+https://en.wiktionary.org/wiki/Help:Audio_pronunciations
+Other recordings show their individual author, source and license links in the app. Project metadata is used to filter recordings; not individually auditioned. Coverage and network availability are not guaranteed.
+Upload index.html, sw.js, audio-notice.txt. Optional: delete old word-audio.js from repository if previously uploaded (no longer loaded). No other files or database changes.
